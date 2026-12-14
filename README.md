@@ -140,12 +140,15 @@ CloudDeck/
 
 ## Costs
 
-| | |
+| Item | Cost |
 |---|---|
-| Railway Hobby Plan | $5/mo |
-| Raspberry Pi Zero 2 W | ~$15 one-time |
-| microSD card | ~$10 one-time |
-| **Total ongoing** | **~$5/mo** |
+| Railway Hobby plan | [$5/month minimum, including $5 of usage](https://docs.railway.com/pricing/plans); usage above that is billed separately. |
+| Raspberry Pi Zero 2 W and microSD card | About $15 and $10 respectively, if you add the optional Pi for remote wake. |
+| Gaming PC electricity | Measure the PC at the wall during play and during the time you keep it ready. |
+
+For example, a PC drawing 300 W for 20 hours of play and 50 W for 40 additional hours while waiting uses 8 kWh. At $0.20/kWh, that's $1.60 for those hours. If the PC draws no power the rest of the month and Railway usage stays within the Hobby allowance, those two costs add up to $6.60, before any Pi power, other devices, or hardware costs. When the PC would have been on for other tasks anyway, count only the difference in electricity use caused by the new schedule.
+
+If you're still deciding between using your existing PC and paying for a hosted gaming service, this [worked comparison of monthly playing costs](https://www.ministryofgaming.com/blog/cloud-gaming-vs-gaming-pc) shows how the same playtime and the PC's resale value affect that decision.
 
 ## License
 
